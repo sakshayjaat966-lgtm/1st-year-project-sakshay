@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Details | ShopEase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="index.html">ShopEase</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link active" href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Product Section -->
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="data:image/jpeg;base64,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" >
+    </div>
+    <div class="col-md-6">
+      <h2>Smartphone Pro X</h2>
+      <p class="text-muted">Brand: TechNova</p>
+      <h4 class="text-primary">$499</h4>
+      <p>Experience speed and performance like never before with the new Smartphone Pro X. 
+         Featuring a stunning display, long battery life, and 5G connectivity.</p>
+      <ul>
+        <li>128GB Storage</li>
+        <li>Triple Camera Setup</li>
+        <li>Fast Charging Support</li>
+        <li>1-Year Warranty</li>
+      </ul>
+      <button class="btn btn-success me-2">Add to Cart</button>
+      <a href="cart.html" class="btn btn-outline-primary">Go to Cart</a>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  <p>&copy; 2025 ShopEase | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
